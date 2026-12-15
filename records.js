@@ -4,6 +4,8 @@ let recordDataPromise;
 
 const spiritADoi = '10.1111/jebm.70208';
 const latestEnglishPublications = [
+  'Ozaki A, Hara A, Nakagomi A, Tyagi A, Obuchi T, Mizutani H, Hirakawa T, Wada M, Gonda K, Tachibana K, Luo X, Estill J, Chen Y, Narimatsu H, Shimmura H, Tabuchi T. Generative AI adoption and health-related use in cancer and chronic illness: a Japanese internet-panel survey. Health Policy and Technology. Published online December 12, 2026. doi:10.1016/j.hlpt.2026.101398. (article)',
+  'Mann SP, Aboy M, Seah JJ, Lin Z, Luo X, Rodger D, Zohny H, Minssen T, Savulescu J, Earp BD. AI and the future of academic peer review. Patterns. Published online December 1, 2026. doi:10.1016/j.patter.2026.101751. (perspective)',
   `Duan Y, Lin H, Zhou Z, Lee MS, Alraek T, Chan AW, Chen Y, Lee YS, Kim TH, Liu J, Liu C, Guo Y, Yan S, He X, Shi L, Xu Z, Luo X, Sng KS, Ngeh E, Spruyt K, Lee B, Poini A, Giovanardi CM, Estill J, Matsuura Y, Birch S, Min LS, Bian Z, Yu L. SPIRIT-A: An extension of SPIRIT 2025 for acupuncture clinical trial protocols. Journal of Evidence-Based Medicine. Published online November 9, 2026. doi:${spiritADoi}. (IF:4.7, reporting guideline)`,
   'Chen Y, Luo X, Zhang L. The second step: Making medical AI answerable to evidence. AI Evidence-Based Medicine. 2026;1(2):53-55. doi:10.1097/ai9.0000000000000015. (editorial)',
   'Wang L, Luo X, Zhang J, Wu M, Wang X, Zhao J, Estill J, Shao R. What can artificial intelligence do for randomized controlled trials?: A scoping review. AI Evidence-Based Medicine. 2026;1(2):76-86. doi:10.1097/ai9.0000000000000019. (review)',
@@ -81,7 +83,7 @@ function renderRecord(container, record) {
         const category = document.createElement('p');
         category.className = 'record-category';
         if (/^Publications \(in English/i.test(line)) {
-          category.textContent = 'Publications (in English, n=125)';
+          category.textContent = 'Publications (in English, n=127)';
         } else if (/^Publications \(in Chinese/i.test(line)) {
           category.textContent = 'Publications (in Chinese, n=73)';
         } else {
